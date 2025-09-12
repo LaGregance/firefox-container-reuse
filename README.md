@@ -19,7 +19,9 @@ To see log: Tools -> Browser Tools -> Browser Console (CMD+MAJ+J) -> Select Mult
 5. Wait the signature to be done and download the xpi file (https://addons.mozilla.org/en-US/developers/addon/002debba3c3946a98008/versions)
 6. Update `update_manifest.json` with your new build
 
-Then you can install the extension using raw github content (like https://raw.githubusercontent.com/LaGregance/firefox-container-reuse/refs/heads/main/web-ext-artifacts/container_reuse_prerelease-1.2.xpi)
+Then you can install the extension using:
+ - Raw github content (click on link https://raw.githubusercontent.com/LaGregance/firefox-container-reuse/refs/heads/main/web-ext-artifacts/container_reuse_prerelease-1.3.xpi)
+ - Manage extensions -> Setting (Gear icon) -> Install add-on from file -> Select the xpi file
 
 Tips: to download the xpi instead of trying to install it:
 - Go to `about:config`, set `browser.altClickSave` to true
