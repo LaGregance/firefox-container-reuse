@@ -13,10 +13,10 @@ To see log: Tools -> Browser Tools -> Browser Console (CMD+MAJ+J) -> Select Mult
 ## Release (Beta - GitHub)
 
 1. Update version in `manifest.json`
-2. Execute `web-ext build`
+2. Execute `./deploy-prerelease.sh`
 3. Go to firefox addon developer Hub (https://addons.mozilla.org/en-US/developers/addon/002debba3c3946a98008/edit)
-4. Click "Upload New Version" -> Select the zip you just created with `web-ext build`
-5. Wait the signature to be done and download the xpi file (see tips bellow)
+4. Click "Upload New Version" -> Select the zip you just created with `./deploy-prerelease.sh`
+5. Wait the signature to be done and download the xpi file (https://addons.mozilla.org/en-US/developers/addon/002debba3c3946a98008/versions)
 6. Update `update_manifest.json` with your new build
 
 Then you can install the extension using raw github content (like https://raw.githubusercontent.com/LaGregance/firefox-container-reuse/refs/heads/main/web-ext-artifacts/container_reuse_prerelease-1.2.xpi)
