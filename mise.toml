@@ -1,0 +1,14 @@
+[tools]
+"npm:web-ext" = "latest"
+
+[tasks."build:prerelease"]
+description = "Build the prerelease zip (self-distributed through GitHub)"
+run = "scripts/build.sh prerelease"
+
+[tasks."build:production"]
+description = "Build the production zip (public AMO listing)"
+run = "scripts/build.sh production"
+
+[tasks.dev]
+description = "Run the extension in a temporary Firefox profile"
+run = "scripts/dev.sh"

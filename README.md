@@ -5,17 +5,35 @@ it will reuse the container of the previous active tab.
 
 It help to keep environment separated will maintaining navigation easy, mainly for separate work & personal stuff.
 
+## Setup
+
+Tools and tasks are managed with [mise](https://mise.jdx.dev): run `mise install` once to get `web-ext`.
+
+`manifest.json` is the manifest of the public AMO listing (https://addons.mozilla.org/firefox/addon/container-reuse/).
+The prerelease build is self-distributed through GitHub: `scripts/assemble.sh` patches the manifest with
+the prerelease add-on id and the `update_url` pointing to `update_manifest.json`.
+
 ## Development
 
-Go to `about:debugging` -> This Firefox -> Load Temporary Add-on (select `manifest.json`).  
+Run `mise run dev` to start Firefox on a temporary profile with the extension loaded.
+
+Alternatively, go to `about:debugging` -> This Firefox -> Load Temporary Add-on (select `manifest.json`).  
 To see log: Tools -> Browser Tools -> Browser Console (CMD+MAJ+J) -> Select Multiprocess
+
+## Release (Production - AMO)
+
+1. Update version in `manifest.json`
+2. Execute `mise run build:production`
+3. Go to firefox addon developer Hub (https://addons.mozilla.org/en-US/developers/addon/container-reuse/versions)
+4. Click "Upload New Version" -> Select `web-ext-artifacts/container_reuse-production-<version>.zip`, distributed "On this site"
+5. Wait for the review, the update is then delivered by AMO
 
 ## Release (Beta - GitHub)
 
 1. Update version in `manifest.json`
-2. Execute `./deploy-prerelease.sh`
+2. Execute `mise run build:prerelease`
 3. Go to firefox addon developer Hub (https://addons.mozilla.org/en-US/developers/addon/002debba3c3946a98008/edit)
-4. Click "Upload New Version" -> Select the zip you just created with `./deploy-prerelease.sh`
+4. Click "Upload New Version" -> Select `web-ext-artifacts/container_reuse-prerelease-<version>.zip`
 5. Wait the signature to be done and download the xpi file (https://addons.mozilla.org/en-US/developers/addon/002debba3c3946a98008/versions)
 6. Update `update_manifest.json` with your new build
 
