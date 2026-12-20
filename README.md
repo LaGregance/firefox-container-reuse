@@ -38,7 +38,7 @@ To see log: Tools -> Browser Tools -> Browser Console (CMD+MAJ+J) -> Select Mult
 6. Update `update_manifest.json` with your new build
 
 Then you can install the extension using:
- - Raw github content (click on link https://raw.githubusercontent.com/LaGregance/firefox-container-reuse/refs/heads/main/web-ext-artifacts/container_reuse_prerelease-1.3.xpi)
+ - Raw github content (click on link https://raw.githubusercontent.com/LaGregance/firefox-container-reuse/refs/heads/main/web-ext-artifacts/container_reuse-prerelease-1.4.xpi)
  - Manage extensions -> Setting (Gear icon) -> Install add-on from file -> Select the xpi file
 
 Tips: to download the xpi instead of trying to install it:

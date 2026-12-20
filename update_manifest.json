@@ -13,6 +13,10 @@
           {
             "version": "1.3",
             "update_link": "https://raw.githubusercontent.com/LaGregance/firefox-container-reuse/refs/heads/main/web-ext-artifacts/container_reuse_prerelease-1.3.xpi"
+          },
+          {
+            "version": "1.4",
+            "update_link": "https://raw.githubusercontent.com/LaGregance/firefox-container-reuse/refs/heads/main/web-ext-artifacts/container_reuse-prerelease-1.4.xpi"
           }
         ]
       }
